@@ -1,103 +1,200 @@
-import Image from "next/image";
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <>
+      {/* Hero Section */}
+      <section className="pt-20 min-h-screen bg-gradient-to-br from-brand-blue via-brand-grey to-brand-grey text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="space-y-8">
+              <h1 className="text-5xl md:text-6xl font-extrabold leading-tight">
+                Transform Your Voice,<br />Transform Your Impact
+              </h1>
+              <p className="text-xl md:text-2xl opacity-95">
+                Expert voice coaching to help you speak with clarity, confidence, and authenticity
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <Link
+                  href="/contact"
+                  className="bg-brand-yellow text-brand-grey px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-300 transition-all hover:shadow-xl hover:-translate-y-1"
+                >
+                  Start Your Journey
+                </Link>
+                <Link
+                  href="/about"
+                  className="border-2 border-brand-yellow text-brand-yellow px-8 py-4 rounded-lg font-semibold text-lg hover:bg-brand-yellow hover:text-brand-grey transition-all hover:shadow-xl hover:-translate-y-1"
+                >
+                  Learn More
+                </Link>
+              </div>
+            </div>
+            <div className="hidden md:block">
+              <div className="w-full h-96 bg-white/10 backdrop-blur-lg rounded-2xl border-2 border-white/20"></div>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-brand-grey">
+            Why Choose Voice Coaching?
+          </h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              {
+                icon: '🎤',
+                title: 'Professional Speaking',
+                description: 'Master the art of public speaking and presentations with confidence and poise',
+              },
+              {
+                icon: '💼',
+                title: 'Executive Presence',
+                description: 'Develop a commanding voice that inspires trust and leadership in any setting',
+              },
+              {
+                icon: '🎯',
+                title: 'Vocal Technique',
+                description: 'Learn proper breathing, projection, and articulation for lasting vocal health',
+              },
+              {
+                icon: '✨',
+                title: 'Personal Branding',
+                description: 'Create a unique vocal identity that sets you apart and resonates with audiences',
+              },
+            ].map((feature, index) => (
+              <div
+                key={index}
+                className="bg-gray-50 p-8 rounded-xl text-center hover:shadow-xl transition-all hover:-translate-y-2 hover:border-2 hover:border-brand-blue"
+              >
+                <div className="text-5xl mb-4">{feature.icon}</div>
+                <h3 className="text-xl font-bold mb-3 text-brand-grey">{feature.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{feature.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-brand-grey">
+            Our Services
+          </h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'One-on-One Coaching',
+                description: 'Personalized sessions tailored to your specific goals and challenges',
+                features: ['Individual assessment', 'Customized training plan', 'Ongoing support and feedback'],
+                featured: false,
+              },
+              {
+                title: 'Group Workshops',
+                description: 'Interactive sessions designed for teams and organizations',
+                features: ['Team building exercises', 'Group practice sessions', 'Collaborative learning'],
+                featured: true,
+              },
+              {
+                title: 'Online Programs',
+                description: 'Flexible learning options accessible from anywhere',
+                features: ['Video lessons', 'Practice exercises', 'Community support'],
+                featured: false,
+              },
+            ].map((service, index) => (
+              <div
+                key={index}
+                className={`bg-white p-8 rounded-xl relative hover:shadow-xl transition-all hover:-translate-y-2 ${
+                  service.featured ? 'border-4 border-brand-blue' : 'border border-gray-200'
+                }`}
+              >
+                {service.featured && (
+                  <span className="absolute -top-4 right-6 bg-brand-yellow text-brand-grey px-4 py-1 rounded-full text-sm font-semibold">
+                    Popular
+                  </span>
+                )}
+                <h3 className="text-2xl font-bold mb-4 text-brand-grey">{service.title}</h3>
+                <p className="text-gray-600 mb-6">{service.description}</p>
+                <ul className="space-y-3 mb-8">
+                  {service.features.map((feature, idx) => (
+                    <li key={idx} className="flex items-start text-gray-700">
+                      <span className="text-brand-blue font-bold mr-2">✓</span>
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <Link
+                  href="/services"
+                  className={`block text-center py-3 px-6 rounded-lg font-semibold transition-colors ${
+                    service.featured
+                      ? 'bg-brand-blue text-white hover:bg-blue-600'
+                      : 'border-2 border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white'
+                  }`}
+                >
+                  Learn More
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-brand-grey">
+            What Our Clients Say
+          </h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                text: 'The voice coaching program completely transformed how I communicate in meetings. I feel more confident and my ideas are finally being heard.',
+                author: 'Sarah Johnson',
+                role: 'Marketing Director',
+              },
+              {
+                text: 'As a teacher, my voice is my most important tool. This coaching helped me project better and reduce vocal strain significantly.',
+                author: 'Michael Chen',
+                role: 'High School Teacher',
+              },
+              {
+                text: 'The techniques I learned have been invaluable for my podcast. My delivery is clearer and more engaging than ever before.',
+                author: 'Emily Rodriguez',
+                role: 'Podcast Host',
+              },
+            ].map((testimonial, index) => (
+              <div key={index} className="bg-gray-50 p-8 rounded-xl shadow-md border-l-4 border-brand-yellow">
+                <p className="text-lg italic text-gray-700 mb-6 leading-relaxed">
+                  &quot;{testimonial.text}&quot;
+                </p>
+                <div>
+                  <p className="font-bold text-brand-grey">{testimonial.author}</p>
+                  <p className="text-sm text-gray-600">{testimonial.role}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-br from-brand-blue via-brand-grey to-brand-grey text-white text-center">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Find Your Voice?</h2>
+          <p className="text-xl md:text-2xl mb-8 opacity-95">
+            Join hundreds of professionals who have transformed their communication skills
+          </p>
+          <Link
+            href="/contact"
+            className="inline-block bg-brand-yellow text-brand-grey px-10 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-300 transition-all hover:shadow-xl hover:-translate-y-1"
+          >
+            Book Your Free Consultation
+          </Link>
+        </div>
+      </section>
+    </>
   );
 }

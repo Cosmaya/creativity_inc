@@ -2,7 +2,14 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #575574;
+
+  /* Brand Colors */
+  --brand-yellow: #fff952;
+  --brand-red: #ff0a00;
+  --brand-blue: #2eb2ff;
+  --brand-grey: #575574;
+  --brand-white: #ffffff;
 }
 
 @theme inline {
@@ -10,6 +17,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Brand color utilities */
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-red: var(--brand-red);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-grey: var(--brand-grey);
+  --color-brand-white: var(--brand-white);
 }
 
 @media (prefers-color-scheme: dark) {
